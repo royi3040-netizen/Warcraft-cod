@@ -1,0 +1,7 @@
+System/data/user.xml*
+System/data/diagnostics.txt
+*.log
+*.exe
+*.dll
+/bin/
+/obj/
