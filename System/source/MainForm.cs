@@ -23,7 +23,7 @@ namespace PrsfAutoType {
    if(s.InputRevision<1){if(s.InputMode==0&&!s.Unicode)s.InputMode=1;s.InputRevision=1;}
    // Repair the 1.2.x automatic WM_CHAR migration once. Future manual choices are retained.
    if(s.InputRevision<3){if(s.InputMode==3){s.InputMode=1;s.Unicode=false;Log("Input settings migration: WM_CHAR -> Scan Code (mode=1)");}s.InputRevision=3;}
-   Text="PrsfAutoType  |  Warcraft Edition  1.2.4"; Size=new Size(1275,820); MinimumSize=new Size(1050,700); StartPosition=FormStartPosition.CenterScreen; ShowInTaskbar=true; TopMost=false; Font=new Font("Arial",10); RightToLeft=RightToLeft.Yes;
+   Text="PrsfAutoType  |  Warcraft Edition  1.2.5"; Size=new Size(1275,820); MinimumSize=new Size(1050,700); StartPosition=FormStartPosition.CenterScreen; ShowInTaskbar=true; TopMost=false; Font=new Font("Arial",10); RightToLeft=RightToLeft.Yes;
 
    TableLayoutPanel main=new TableLayoutPanel{Dock=DockStyle.Fill,ColumnCount=1,RowCount=7,Padding=new Padding(14)};
    main.RowStyles.Add(new RowStyle(SizeType.Absolute,78));

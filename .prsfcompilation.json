@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "version": "1.2.5",
+  "builds": {
+    "windows": {
+      "script": "packaging/prsfcompilation/build-windows.ps1",
+      "output": "@RUN/Warcraft-cod-Windows.zip",
+      "tools": []
+    }
+  },
+  "preview": {
+    "script": "System/Run.ps1",
+    "tools": []
+  }
+}

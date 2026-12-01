@@ -5,3 +5,4 @@ System/data/diagnostics.txt
 *.dll
 /bin/
 /obj/
+/dist/
